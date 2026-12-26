@@ -1,11 +1,6 @@
 <div align="center">
 
-<!-- Snake animation - update the URL after enabling the workflow (see instructions.md) -->
-<img src="https://raw.githubusercontent.com/Nandhu29696/Nandhu29696/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=680&lines=Senior+Full+Stack+Java+Developer;Java+%7C+Spring+Boot+%7C+React.js+%7C+Node.js;Building+Scalable+Cloud-Native+Systems;5%2B+Years+%7C+Healthcare+%26+Enterprise+Domains" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=680&lines=Senior+Full+Stack+Java+Developer;Java+%7C+Spring+Boot+%7C+React.js+%7C+Node.js;Building+Scalable+Cloud-Native+Systems;5%2B+Years+%7C+Healthcare+%26+Enterprise+Domains" alt="Typing SVG" />
 
 <br/>
 
